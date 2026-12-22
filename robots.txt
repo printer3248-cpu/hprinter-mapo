@@ -29,3 +29,5 @@ User-agent: Bingbot
 Allow: /
 
 Sitemap: https://mapo.hprinter.co.kr/sitemap.xml
+
+#DaumWebMasterTool:c076b5f1eccbe781b3465c44ab4ee18cbdc86597d9b797175230fab743a63288:ANvGM16H7lreemQleAEgWQ==
